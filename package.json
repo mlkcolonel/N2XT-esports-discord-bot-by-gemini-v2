@@ -1,0 +1,20 @@
+{
+  "name": "n2xt-discord-bot",
+  "version": "1.1.1",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "cookie-session": "^2.1.0",
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "libsodium-wrappers": "^0.7.15",
+    "mongodb": "^6.10.0"
+  }
+}
